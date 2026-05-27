@@ -1,0 +1,33 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box; 
+}
+
+.contanier{
+    background-color:aqua;
+    font-size:40px;
+    border:10px solid red;
+    padding:10px;
+    color:black;
+    width:70%;
+    border-radius:5px;  
+    white-space:nowrap; 
+    overflow:hidden;
+    
+}
+p{
+    margin-left:100%;
+    animation-name:moving;
+    animation-duration:5s;
+    animation-iteration-count:infinte;
+}
+
+@keyframes moving{
+    from{
+        margin-left:100%;
+    }
+    to{
+        margin-left:-100%;
+    }
+}

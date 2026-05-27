@@ -1,0 +1,54 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+.container{
+    background-color:aqua;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:800px;
+    width:800px;
+    padding:10px;
+    margin:10px;
+    perspective: 800px;              /*for z direction*/
+
+}
+
+.box{
+    background-color:orange;
+    height:150px;
+    width:150px;
+    cursor:pointer;
+    /* transition-duration:3s;
+    transition-property:all;
+    transition-delay:2s;
+    transition-timing-function:ease-in; */
+    transition:all 3s ease-in 2s;
+    font-size:50px;
+    color:white;
+    animation-name:moving;
+    animation-duration:3s;
+    animation-iteration-count:1;
+}
+
+@keyframes moving{                  /*self rotation*/
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
+.box:hover{
+    background-color:purple;
+    height:300px;
+    width:300px;
+    /* transform:scale(2);
+    transform:translate(100px, 200px);
+    transform:rotate(30deg);
+    transform:skewX(30deg); */
+    transform: scale(2) translate(100px, 200px) rotate(30deg) skewX(30deg);
+    transform: rotateX(90deg);
+}

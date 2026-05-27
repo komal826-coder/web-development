@@ -1,0 +1,114 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+.base{
+    background-color:black;
+}
+.container{
+    height:1500px;
+    width:1500px;
+    background-color:rgb(34, 34, 168);
+    position:relative;
+}
+.box{
+    height:150px;
+    width:150px;
+    font-size:20px;
+    color:black;
+    position:absolute;
+    
+
+}
+.sun{
+    border-radius:50%;
+    background-color:yellow;
+    box-shadow:0px 0px 5px 10px red;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:50%;
+    left:50%;
+    transform:translate(-50% ,-50%);
+}
+.first{
+     border-radius:50%;
+    background-color:brown;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:50%;
+    left:45%;
+    height:50px;
+    width:50px;
+    font-size:15px;
+    animation:moving;
+    animation-duration:3s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+     transform:rotate(360deg);
+
+}
+.second{
+     border-radius:50%;
+    background-color:rgba(197, 113, 10, 0.485);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:50%;
+    left:40%;
+    height:60px;
+    width:60px;
+    font-size:20px;
+    animation:moving;
+    animation-duration:3s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+     transform:rotate(360deg);
+
+}
+.third{
+     border-radius:50%;
+    background-color:rgb(20, 133, 20);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:40%;
+    left:30%;
+    height:70px;
+    width:70px;
+    font-size:15px;
+    animation:moving;
+    animation-duration:3s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+        transform:rotate(360deg);
+
+}
+.fourth{
+     border-radius:50%;
+    background-color:rgb(243, 3, 3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    top:35%;
+    left:25%;
+    height:80px;
+    width:80px;
+    font-size:15px;
+    animation:moving;
+    animation-duration:3s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transform:rotate(360deg);
+}
+
+@keyframes moving{
+    from{
+        transform: rotate(0deg) translateX(200px);
+    }
+    to{
+        transform:rotate(360deg) translateX(200px);
+    }
+}

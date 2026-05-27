@@ -1,0 +1,36 @@
+*{
+    padding:0PX;
+    MARGIN:0PX;
+}
+
+body{
+    background-color:black;
+}
+.container{
+    display:flex;
+    padding:5px;
+    background-color:aqua;
+    gap:5px;
+}
+
+.box{
+    height:300px;
+    width:200px;
+}
+.first{
+    background-color:orange;
+}
+.second{
+    display:flex;
+    background-color:chocolate;
+    flex-direction:column ; 
+    gap:20px;
+}
+.child1{
+    background-color:blueviolet;
+    height:140px;
+}
+.child2{
+    background-color:cadetblue;
+    height:140px;
+}

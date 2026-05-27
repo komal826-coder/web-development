@@ -1,0 +1,48 @@
+h1{
+    background-color:coral !important;   /*important mark is first priority*/
+}
+h2{
+    background-color:pink; 
+}
+.classA{
+    background-color:gray;
+}
+#firstID{
+    background-color:brown;
+}
+#firstID{
+    background-color:cyan;
+    background-color:wheat;
+}
+
+h2{
+    position:relative ;               /* relative original position pr  kisi ko nhi aane dete */
+    left:100px;
+    /*top:30px;
+    right:20px;
+    bottom:50px;*/
+}
+
+h4{
+    background-color:burlywood;
+    position: fixed;
+    top:0px;
+    left:250px;
+    z-index:50px;                     /*for visiblle */
+} 
+*{
+    margin:0px;
+    padding:0px;
+}
+
+h3{
+    background-color:brown;
+    position:sticky;
+    top:0px;
+}
+h5{
+    background-color:red;           /*ancestor = parent ke according khud ko set krega */
+    position:absolute;
+    left:60px;
+    top:0px;
+}

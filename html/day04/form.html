@@ -1,0 +1,61 @@
+<!DOCTYPE html>                                            <!--boiler-->
+<html lang="en">                                           <!--language-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>                                     <!--title-->
+</head>
+<body>
+    <form>                                                                  <!--form creat-->     
+        <lable for="name">name:</lable>                                      <!--lable = use for show the text ki likhna kya h -->
+        <input type="text" name="username" id="name" placeholder="user name" required>                        <!--type = use for what is the type of your text like number , text,password,radio,checkbox-->
+        <br><br>                                                             
+        <lable>father name:</lable>
+        <input type="text" name="username" placeholder="father name">                                <!--name = use in this ki hmari value backend me same jgh jaye glt jgh na jaye-->
+
+        <br><br>
+        <lable>age:</lable>
+        <input type="number" name="userage" placeholder="user age">
+
+        <br><br>
+        <lable>password:</lable>
+        <input type="password" name="userpassword">
+
+        <br><br>
+        <lable for="male">male</lable>                                                   <!--for and id use for name pe click krte hi likhna start ho jaye id in backend-->
+        <input type="radio" name="gender" id="male" value="male">                         <!--radio= ek type h circle on off krte h -->
+        <lable for="female">female</lable>
+        <input type="radio" name="gender" id="female" value="female">                    <!--value = use for not show in backend on off show that use value -->
+        <lable for="other">other:</lable>
+        <input type="radio" name="gender" id="other" value="other">
+
+        <br><br>
+        <lable for="c++">c++</lable>
+        <input type="checkbox" name="subject" id="c++" value="c++">                     <!--checkbox= use for multiple circle on off -->
+
+        <lable for="java">java</lable>
+        <input type="checkbox" name="subject" id="java" value="java">
+
+        <lable for="python">python</lable>
+        <input type="checkbox" name="subject" id="python" value="python">
+        <br><br>
+
+        <lable for="address">address</lable>
+        <br>
+        <textarea name="address" id="address" row="30" column="70"></textarea>
+        <br><br>
+
+        <lable for="course"> select course</lable>
+        <select name="course" id="course">
+            <option value="cse">cse</option>
+            <option value="it">it</option>
+            <option value="csai">csai</option>
+        </select>
+        <br><br>
+        <input type="submit">
+        <button type="submit">register</button>
+        <button>clear <form action=""></form></button>
+          
+    </form>
+</body>
+</html>

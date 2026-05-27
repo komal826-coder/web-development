@@ -1,0 +1,33 @@
+#container{
+    height:200px;
+    width:300px;
+    background-color:yellow;
+    position:relative;
+    top:250px;
+    left:250px;
+}
+.box{
+    background-color:rgb(49, 49, 230);
+}
+.first,.third{ 
+    height:85px;
+    width:85px;
+}
+
+.third{
+    position:absolute;
+    bottom:0px;
+}
+.second,.fourth{
+    height:85px;
+    width:150px;
+    right:0px
+}
+.second{
+    position:absolute;
+    top:0px;
+}
+.fourth{
+    position:absolute;
+    bottom:0px;
+}

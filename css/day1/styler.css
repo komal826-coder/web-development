@@ -1,0 +1,54 @@
+/* id  base selecter*/       /*id unique*/
+#first{
+    background-color:burlywood;
+}
+
+#second{
+    background-color:deeppink;
+}
+
+/*tagelement selector*/
+h1{
+    background-color:blue;
+}
+
+ul{
+    background-color:chartreuse
+}
+
+/*class base selection */      /*class can be repeat*/
+.third{
+    background-color:crimson;
+}
+
+h1,fourth,#first{
+    background-color:chartreuse;
+}
+#first{
+    background-color:rgba(157, 91, 219,0.9) ;         /*a = transperent */
+}
+h1{
+    background-color:hsl(110, 34%, 29%) ;  /*hue =color , lightness= brightness 0% = white , 100% black */
+}
+
+  /*hexadecimal color */
+  .third{
+    background:#454545 ;        /*starting two value = red other two = green and other= blue*/
+  }
+h1{
+    font-size:50px;
+    font-family:Georgia, 'Times New Roman', Times, serif
+    font-weight: 900;
+    font-style::picker-icon
+}
+li{
+    font-size:lem;  
+    font-family:"gill sans","gill sanmt ", calibri , "treuchet ms"  ;               /*lem=parent ke according size */
+}
+html{
+    font-size: 40px;
+}
+h2{
+    font-size: 0.6rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}

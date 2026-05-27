@@ -1,0 +1,33 @@
+span{                                          /*span = inline element*/
+    color:darkmagenta ;
+    background-color:chartreuse;
+    padding:3px;                             /*in span padding apply only horizontal visuly show but not apply*/
+    margin:5px;                              /* in span margin apply only horizontal viusly show but not apply */
+                                          /*height and width are not apply in span */                          
+    /*display:block; */                /*behave like a block level */                                                 
+} 
+
+
+
+h1{                                  /*block level*/
+    background-color:blue ;
+    height:10px;
+    width:20px;
+   display:inline ;                    /* behave like inline function*/
+   border:10px solid green;
+   padding:10px ;
+   box-sizing:content-box;            /* height and width = content box */
+    
+}
+
+*{                                 /*universel star */   
+    padding:0px ;
+    margin:0px;                /* default space remove*/
+}
+h2{
+    background-color:pink;
+    /*display:inline-block;    */     /*behave like both inline and block */
+    border:10px solid green;
+   padding:10px ;
+   box-sizing:border-box;           /*height and width = padding + border + content */
+}

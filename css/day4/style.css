@@ -1,0 +1,37 @@
+#container{
+    background-color:bisque;
+    display:flex;
+    flex-direction:row;
+    height:400px;
+ /*   flex-direction:row-reverse;
+    flex-direction:column;     */
+    justify-content:center; /*start , end , space-around , space-between , space-evenly , */
+    align-items: center;      
+    flex-wrap:wrap ;     /* addest according to screen */
+    gap:10px;       /* work like a margin */
+}
+/* justify content: main axis kr around kaam krta h 
+main axis decide by flex direction 
+         align items work cross axis */
+.box{
+    height:100px;
+    width:100px;
+}
+
+.first{
+    background-color:orange;
+    flex-shrink:4;              /* shrink with 4 guna compare to other*/
+    flex-basis:200px;         /* override main axis ke around */
+    flex-grow:1;
+}
+.second{
+    background-color:aliceblue;
+    flex-grow:2;                        /* fill khali space*/
+}
+.third{
+    background-color:aqua;
+    align-self:flex-start ;             
+}
+.fourth{
+    background-color:rgb(54, 26, 26);
+}

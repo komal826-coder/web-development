@@ -1,0 +1,35 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+
+.container{
+    display:grid;
+    height:800px;
+    width:800px;
+    grid-template-rows:1fr 1fr 1fr ;
+    grid-template-columns:1fr 1fr 1fr 1fr ;
+    gap:5px;
+    padding:10px;
+}
+.box{
+    background-color:cornflowerblue;
+}
+.first{
+    grid-row:1/2;
+}
+.second{
+    grid-column:2/4;
+    grid-row: 1;
+}
+.four{
+    grid-row:2/3;;
+}
+.six{
+    grid-column:3/4;
+}
+.five{
+    grid-row:2/3;
+    grid-column:2;
+}

@@ -1,0 +1,41 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    background-color:white;
+    height:400px;
+    width:250px;
+    padding:60px;
+    border-radius:20px;
+
+}
+
+h1{
+    color:black;
+    text-align:center;
+    margin:20px;
+}
+
+lavel{
+    font-size:15px;
+    font-weight:600;
+    margin-bottom:10px;
+}
+
+input{
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:200px;
+    height:20px;
+    width:100%;
+
+}

@@ -1,0 +1,29 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+    font-size:30px;
+}
+
+.container{
+    height:400px;
+    width:400px;
+    background-color:aqua;
+    display:grid;
+    grid-template-rows:1fr 1fr ;         /* insted of this 200px 200px; */
+    grid-template-columns:1fr 1fr ;          /* insted of this 200px 200px;*/
+    gap:10px;
+    padding:10px;
+}
+.box1{
+    background-color:aquamarine;
+}
+.box2{
+    background-color:green;
+}
+.box3{
+    background-color:blue;
+}
+.box4{
+    background-color:brown;
+}

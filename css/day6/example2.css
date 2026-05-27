@@ -1,0 +1,15 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:box-order;
+}
+
+.container{
+    background-color:yellowgreen;
+    height:400px;
+    width:400px;
+    box-shadow:20px 10px 5px 30px blue;
+   /* box-shadow:inset 10px 10px;          shadow andr aayegi */
+}
+
+/*offset-X  offset-Y  blur-radius  spread-radius */
